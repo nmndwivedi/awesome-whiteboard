@@ -56,6 +56,7 @@ Run your own server.
 - [Whitebird](https://github.com/wbrijesh/whitebird) — open-source web-based collaborative whiteboard.
 - [Drawpile](https://github.com/drawpile/Drawpile) — GPL-3.0. Collaborative *painting* rather than diagramming, with a mature session server.
 - [OpenBoard](https://github.com/OpenBoard-org/OpenBoard) — GPL-3.0. Interactive whiteboard for schools and universities.
+- [Slatebox](https://github.com/Slatebox/slatebox) — MIT, except the `enterprise/` folder, which is source-available and free to run in any Slatebox install. Real-time team canvas for mind maps, flowcharts, diagrams and presentations; agents connect over MCP and their edits land as ordinary notes. Self-hosts as one container with the app, live relay and MongoDB inside. Built around notes and connectors, so it suits structured diagrams more than freehand sketching, and the bundled database makes it a heavier install than a drawing-only board.
 
 ## Sync and collaboration
 
