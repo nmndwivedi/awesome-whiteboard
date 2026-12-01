@@ -42,6 +42,7 @@ The building blocks — useful when you're writing your own surface.
 ## Whiteboard apps
 
 - [Excalidraw](https://excalidraw.com) — MIT. Free, no signup, end-to-end-encrypted collaboration, works offline.
+- [drawchi](https://drawchi.app) — MIT. Excalidraw workspace with browser autosave and optional GitHub or Google Drive sync. It does not offer live multiplayer editing.
 - [tldraw](https://tldraw.com) — the hosted app is free to use.
 - [Quickdraw](https://app.tryquickdraw.com) — MIT. Free, no signup, saves locally.
 - [Obsidian Canvas](https://obsidian.md/canvas) — proprietary app; the [`.canvas` file format](https://jsoncanvas.org) it introduced is open (MIT).
