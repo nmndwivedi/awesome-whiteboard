@@ -44,6 +44,7 @@ The building blocks — useful when you're writing your own surface.
 - [Excalidraw](https://excalidraw.com) — MIT. Free, no signup, end-to-end-encrypted collaboration, works offline.
 - [tldraw](https://tldraw.com) — the hosted app is free to use.
 - [Quickdraw](https://app.tryquickdraw.com) — MIT. Free, no signup, saves locally.
+- [Freedom AI](https://freedomai-app.vercel.app/?lang=en) — proprietary, free. Hosted real-time whiteboard for small teams, with sticky notes, a shared to-do calendar, and image background removal. No self-hosting, guest boards are deleted 24 hours after the last edit, and joining through an invite link needs a Google sign-in.
 - [Obsidian Canvas](https://obsidian.md/canvas) — proprietary app; the [`.canvas` file format](https://jsoncanvas.org) it introduced is open (MIT).
 - [Miro](https://miro.com), [FigJam](https://figma.com/figjam), [Microsoft Whiteboard](https://www.microsoft.com/microsoft-365/microsoft-whiteboard/digital-whiteboard-app) — proprietary, team-oriented, free tiers available. Google's Jamboard was discontinued on December 31, 2024.
 
